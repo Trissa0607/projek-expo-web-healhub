@@ -1,0 +1,347 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HealHub - Eksplorasi Kesehatan Mental</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+        <!-- Feather Icons -->
+        <script src="https://unpkg.com/feather-icons"></script>
+
+        <!-- My Style -->
+        <link rel="stylesheet" href="style-articles copy.css">
+    </head>
+    <body>
+        <!-- Navbar Start -->
+        <nav class="navbar">
+            <a href="#" class="navbar-logo">Heal<span>Hub</span>.</a>
+            
+            <div class="navbar-nav">
+                <a href="index.html">Home</a>
+                <a href="Artikel.html">Artikel</a>
+                <a href="tes.html">Tes Kesehatan</a>
+            </div>
+
+            <!-- Icon -->
+            <div class="navbar-extra">
+                <a href="#" id="search-button"><i data-feather="search"></i></a>
+                <a href="#" id="menu"><i data-feather="menu"></i></a>
+            </div>
+            
+            <!-- Search Form Start -->
+            <div class="search-form">
+                <input type="search" id="search-box" placeholder="Cari kategori artikel..." autocomplete="off">
+                <label for="search-box"><i data-feather="search"></i></label>
+                <div id="search-dropdown" class="search-dropdown"></div> <!-- Tambahan untuk dropdown -->
+            </div>
+            <!-- Search Form End -->
+        </nav>
+        <!-- Navbar End -->
+        
+        <section class="hero" id="home">
+            <main class="content">
+                <p class="desc">Edukasi & Penanganan Terpercaya</p>
+                <h1 class="title">Eksplorasi Kesehatan Mental</h1>
+            </main>
+        </section>
+
+        <section class="container">
+            <div class="head">
+                <a href="#" class="filter-btn active" data-filter="all">Semua</a>
+                <a href="#" class="filter-btn" data-filter="kecemasan">Kecemasan</a>
+                <a href="#" class="filter-btn" data-filter="ptsd">PTSD</a>
+                <a href="#" class="filter-btn" data-filter="depresi">Depresi</a>
+            </div>
+
+            <div class="row" id="article-row">
+                <div class="box" data-category="kecemasan" data-full-description="
+                Gangguan Kecemasan Umum (Generalized Anxiety Disorder/GAD) adalah kondisi ketika seseorang mengalami rasa cemas berlebihan dan terus-menerus terhadap berbagai aspek kehidupan, seperti pekerjaan, kesehatan, keuangan, atau hubungan sosial. Kecemasan ini sulit dikendalikan dan berlangsung hampir setiap hari selama minimal enam bulan.
+
+                Penderita GAD sering merasa gelisah, mudah lelah, sulit berkonsentrasi, serta mengalami gangguan tidur. Secara fisik, kecemasan dapat muncul dalam bentuk ketegangan otot, sakit kepala, atau gangguan pencernaan. Tanpa penanganan, kondisi ini dapat menurunkan kualitas hidup dan produktivitas.
+
+                Penanganan GAD meliputi psikoterapi seperti Cognitive Behavioral Therapy (CBT), latihan relaksasi, manajemen stres, serta dalam beberapa kasus penggunaan obat sesuai anjuran profesional kesehatan mental.
+
+                ">
+                    <div class="category-tag">Kecemasan</div>
+                        <div class="img-container">
+                            <img src="artikel/Gangguan Kecemasan Umum.png" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Gangguan Kecemasan Umum</h3>
+                        <p>Khawatir berlebihan tentang berbagai hal sehari-hari seperti pekerjaan, kesehatan, atau keuangan, yang berlangsung minimal 6 bulan.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+                
+                <div class="box" data-category="kecemasan" data-full-description="Gangguan panik ditandai dengan serangan panik berulang yang muncul secara tiba-tiba tanpa pemicu yang jelas. Serangan ini disertai gejala fisik yang intens seperti jantung berdebar kencang, sesak napas, pusing, nyeri dada, hingga rasa seperti akan pingsan atau kehilangan kendali.
+
+                Banyak penderita gangguan panik hidup dalam ketakutan akan serangan berikutnya, sehingga membatasi aktivitas sehari-hari. Rasa takut ini dapat berkembang menjadi agorafobia, yaitu ketakutan berada di tempat tertentu.
+
+                Penanganan melibatkan psikoterapi, teknik relaksasi, serta pengobatan medis bila diperlukan. Dengan perawatan yang konsisten, gangguan panik dapat dikendalikan.
+
+                ">
+                    <div class="category-tag">Kecemasan</div>
+                        <div class="img-container">
+                            <img src="image/Bully.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Memahami Panic Attack</h3>
+                        <p>Pelajari cara mengelola serangan panik dengan teknik pernapasan yang tepat dan bantuan profesional.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="kecemasan" data-full-description="
+                Gangguan Kecemasan Sosial adalah ketakutan intens terhadap situasi sosial atau interaksi dengan orang lain, karena khawatir akan dipermalukan, dinilai negatif, atau ditolak. Ketakutan ini bisa muncul saat berbicara di depan umum, bertemu orang baru, atau bahkan saat makan di tempat umum.
+
+                Kondisi ini sering membuat penderitanya menghindari situasi sosial, yang pada akhirnya berdampak pada hubungan, pendidikan, dan karier. Gejala fisik yang muncul dapat berupa wajah memerah, gemetar, berkeringat, atau mual.
+
+                Dengan terapi yang tepat, seperti CBT dan latihan keterampilan sosial, penderita dapat belajar mengelola kecemasan dan membangun kepercayaan diri secara bertahap.
+
+                ">
+                    <div class="category-tag">Kecemasan</div>
+                        <div class="img-container">
+                            <img src="artikel/Gangguan Kecemasan Sosial.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Gangguan Kecemasan Sosial</h3>
+                        <p>Takut ekstrem terhadap situasi sosial, seperti berbicara di depan umum atau bertemu orang baru, karena khawatir diejek atau dihakimi</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="kecemasan" data-full-description="
+
+                ">
+                    <div class="category-tag">Kecemasan</div>
+                        <div class="img-container">
+                            <img src="artikel/Gangguan Panik.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Gangguan Panik</h3>
+                        <p>Serangan panik mendadak dengan gejala fisik seperti jantung berdegup kencang, sesak napas, atau pusing, tanpa pemicu jelas. Penderita sering takut mengalami serangan lagi.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="kecemasan" data-full-description="
+                Tanda-tanda kecemasan muncul dalam berbagai bentuk fisik, emosional, dan perilaku, yang bisa berbeda antar individu. Mengenali gejala ini sejak dini membantu mencegah kondisi memburuk. 
+                Gejala Fisik
+                Gejala fisik sering terasa nyata dan mirip dengan masalah kesehatan lain, sehingga mudah disalahpahami.
+                •	Jantung berdebar kencang atau palpitasi.
+                •	Sesak napas, hiperventilasi, atau bernapas cepat.
+                •	Berkeringat berlebih, gemetar, atau keringat dingin.
+                •	Nyeri otot, ketegangan otot, sakit kepala, atau pusing.
+                •	Mudah lelah, lemah, atau gangguan pencernaan seperti mual.
+                Gejala Emosional dan Kognitif
+                Aspek mental ini membuat pikiran sulit tenang dan memengaruhi konsentrasi.
+                •	Khawatir atau cemas berlebihan tanpa alasan jelas.
+                •	Gelisah, tegang, mudah marah, atau tersinggung.
+                •	Sulit konsentrasi, pikiran kosong, atau merasa bahaya akan datang.
+                •	Sulit tidur atau insomnia berkepanjangan.
+                Gejala Perilaku
+                Perilaku sering menjadi cara menghindari pemicu kecemasan.
+                •	Menghindari situasi sosial atau tempat ramai.
+                •	Mudah kaget atau reaksi berlebih terhadap stimulus kecil.
+                •	Sering ingin buang air kecil atau kebiasaan kompulsif sementara.
+                Jika tanda-tanda ini berlangsung lebih dari dua minggu dan mengganggu aktivitas, segera konsultasi profesional seperti psikolog.
+
+                ">
+                    <div class="category-tag">Kecemasan</div>
+                        <div class="img-container">
+                            <img src="artikel/Tanda Tanda kecemasan.jpg.png" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Tanda Tanda kecemasan</h3>
+                        <p>Tanda-tanda kecemasan muncul dalam berbagai bentuk fisik, emosional, dan perilaku, yang bisa berbeda antar individu. Mengenali gejala ini sejak dini membantu mencegah kondisi memburuk. </p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="ptsd" data-full-description="
+                Post-Traumatic Stress Disorder (PTSD) adalah gangguan kesehatan mental yang muncul setelah seseorang mengalami atau menyaksikan peristiwa traumatis, seperti kecelakaan, kekerasan, bencana alam, atau perang. Kondisi ini mengganggu kehidupan sehari-hari karena menyebabkan ingatan traumatis yang berulang, menghindari pemicu, serta peningkatan kewaspadaan berlebih. adalah gangguan kesehatan mental yang muncul setelah seseorang mengalami atau menyaksikan peristiwa traumatis, seperti kecelakaan, kekerasan, bencana alam, atau perang. Kondisi ini mengganggu kehidupan sehari-hari karena menyebabkan ingatan traumatis yang berulang, menghindari pemicu, serta peningkatan kewaspadaan berlebih.
+                ">
+                    <div class="category-tag">PTSD</div>
+                        <div class="img-container">
+                            <img src="artikel/Post-Traumatic Stress Disorder (PTSD).jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Post-Traumatic Stress Disorder (PTSD)</h3>
+                        <p>PTSD aalah gangguan mental akibat pengalaman traumatis yang berdampak jangka panjang pada emosi dan perilaku.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="ptsd" data-full-description="
+                PTSD dapat diklasifikasikan berdasarkan durasi gejala dan pemicunya.
+                •	PTSD Akut: Gejala muncul kurang dari tiga bulan setelah trauma dan sering mereda dengan cepat.
+                •	PTSD Kronis: Gejala bertahan lebih dari tiga bulan, memengaruhi fungsi sosial dan pekerjaan secara berkelanjutan.
+                PTSD dengan Penundaan: Gejala baru timbul enam bulan atau lebih setelah kejadian traumatis.
+                Cara Mengatasi  
+                Pengobatan PTSD melibatkan pendekatan profesional dan dukungan diri, dengan psikoterapi sebagai pilihan utama.
+                Psikoterapi:
+                •	Terapi Perilaku Kognitif (CBT) membantu mengubah pola pikir negatif terkait trauma.
+                •	Terapi Paparan memungkinkan menghadapi ingatan traumatis secara bertahap dalam lingkungan aman.
+                •	EMDR (Eye Movement Desensitization and Reprocessing) memproses ulang ingatan dengan gerakan mata.
+                Pengobatan Obat: Antidepresan seperti SSRI mengurangi gejala depresi dan kecemasan, sementara prazosin menangani mimpi buruk.
+                ">
+                    <div class="category-tag">PTSD</div>
+                        <div class="img-container">
+                            <img src="artikel/Jenis Jenis Post-Traumatic Stress Disorder (PTSD).png" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Jenis Jenis dan pencegahan PTSD</h3>
+                        <p>PTSD memiliki beberapa jenis dengan pendekatan penanganan yang dapat membantu pemulihan penderita.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="depresi" data-full-description="
+                Depresi mayor ditandai dengan kesedihan intens, kehilangan minat aktivitas, dan gangguan tidur atau nafsu makan selama minimal dua minggu, sehingga mengganggu kehidupan sehari-hari. Distimia, atau depresi persisten, berlangsung lebih dari dua tahun dengan gejala lebih ringan tapi kronis, seperti kurang percaya diri dan sulit konsentrasi.
+                ">
+                    <div class="category-tag">Depresi</div>
+                        <div class="img-container">
+                            <img src="artikel/depresi mayor.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Despresi Mayor</h3>
+                        <p>Depresi mayor ditandai oleh perasaan sedih mendalam, kehilangan minat, dan gangguan fungsi sehari-hari.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="depresi" data-full-description="
+                Gangguan bipolar melibatkan siklus depresi bergantian dengan mania atau euforia berlebih, yang memerlukan pengobatan khusus. Depresi psikotik disertai delusi atau halusinasi, membuat penderita sulit membedakan realitas
+                ">
+                    <div class="category-tag">Depresi</div>
+                        <div class="img-container">
+                            <img src="artikel/Gangguan Bipolar.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Gangguan bipolar</h3>
+                        <p>Gangguan suasana hati dengan perubahan ekstrem antara fase depresi dan mania yang memengaruhi aktivitas harian.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="depresi" data-full-description="
+                Depresi postpartum adalah gangguan kesehatan mental yang dialami ibu setelah melahirkan, ditandai dengan perasaan sedih, cemas, dan lelah berlebih yang mengganggu kemampuan merawat diri dan bayi.
+                ">
+                    <div class="category-tag">Depresi</div>
+                        <div class="img-container">
+                            <img src="artikel/Depresi Postpartum.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Depresi Postpartum</h3>
+                        <p>Depresi yang dialami ibu setelah melahirkan dan memengaruhi kondisi emosional serta peran sebagai orang tua.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="depresi" data-full-description="
+                Depresi premenstrual, atau Premenstrual Dysphoric Disorder (PMDD), adalah kondisi gangguan suasana hati yang muncul menjelang menstruasi. Gejalanya meliputi perubahan emosi yang drastis, perasaan sedih mendalam, mudah marah, cemas, serta kelelahan berlebihan.
+
+                Kondisi ini dapat mengganggu aktivitas sehari-hari, hubungan sosial, dan produktivitas. Berbeda dengan PMS biasa, depresi premenstrual memiliki intensitas gejala yang lebih berat dan membutuhkan perhatian khusus.
+
+                Penanganan dapat berupa perubahan gaya hidup, manajemen stres, terapi psikologis, serta pengobatan sesuai rekomendasi tenaga medis.
+
+                ">
+                    <div class="category-tag">Depresi</div>
+                        <div class="img-container">
+                            <img src="artikel/Despresi Premenstrual.jpg" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Despresi Premenstrual</h3>
+                        <p>Gangguan suasana hati berat yang muncul sebelum menstruasi dan berdampak pada emosi serta aktivitas.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+
+
+                <div class="box" data-category="depresi" data-full-description="
+                Tanda-tanda depresi dapat muncul secara emosional, fisik, dan perilaku, serta berlangsung dalam jangka waktu yang lama. Mengenali gejala sejak dini sangat penting untuk mencegah kondisi semakin memburuk.
+
+                Gejala Emosional:
+                • Perasaan sedih berkepanjangan, hampa, atau putus asa.
+                • Kehilangan minat dan motivasi terhadap aktivitas yang sebelumnya disukai.
+                • Perasaan bersalah berlebihan dan rendah diri.
+
+                Gejala Fisik:
+                • Gangguan tidur, baik insomnia maupun tidur berlebihan.
+                • Perubahan nafsu makan dan berat badan.
+                • Kelelahan meskipun tidak melakukan aktivitas berat.
+
+                Gejala Perilaku:
+                • Menarik diri dari lingkungan sosial.
+                • Kesulitan berkonsentrasi dan mengambil keputusan.
+                • Munculnya pikiran untuk menyakiti diri sendiri.
+
+                Jika gejala ini berlangsung lebih dari dua minggu dan mengganggu kehidupan sehari-hari, segera cari bantuan profesional.
+
+                ">
+                    <div class="category-tag">Depresi</div>
+                        <div class="img-container">
+                            <img src="artikel/Tanda tanda Despresi.png" alt="Ilustrasi serangan panik untuk artikel tentang kecemasan" class="image-box">
+                        </div>
+                        <h3 class="title">Tanda tanda Despresi</h3>
+                        <p>Mengenali gejala depresi sejak dini membantu mendapatkan penanganan yang tepat dan mencegah kondisi memburuk.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button id="prev-page" class="page-btn"><i data-feather="chevron-left"></i></button>
+                <div id="page-numbers"></div>
+                <button id="next-page" class="page-btn"><i data-feather="chevron-right"></i></button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h2>Heal<span>Hub</span>.</h2>
+                    <p>Platform edukasi kesehatan mental untuk membantu kamu memahami, menerima, dan bertumbuh.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Menu</h3>
+                    <a href="index.html">Home</a>
+                    <a href="Artikel.html">Artikel</a>
+                    <a href="tes.html">Tes Psikotes</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Kategori</h3>
+                    <a href="#" data-filter="kecemasan">Kecemasan</a>
+                    <a href="#" data-filter="depresi">Depresi</a>
+                    <a href="#" data-filter="ptsd">PTSD</a>
+                </div>
+
+                <div class="footer-social">
+                    <h3>Ikuti Kami</h3>
+                    <div class="social-icons">
+                        <a href="#"><i data-feather="instagram"></i></a>
+                        <a href="#"><i data-feather="twitter"></i></a>
+                        <a href="#"><i data-feather="facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 HealHub. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <!-- Modal untuk artikel lengkap -->
+    <div id="article-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-category-tag"></div>
+            <img class="modal-image" src="" alt="">
+            <h2 class="modal-title"></h2>
+            <p class="modal-description"></p>
+        </div>
+    </div>
+
+        <!-- My JavaScript -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+        <script src="js/script-articles copy.js"></script>
+
+        <script>
+            feather.replace();
+        </script>
+    </body>
+    </html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tes Psikotes</title>
+    <link rel="stylesheet" href="style-tes.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- Feathers Icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <div class="selfcare-modal" id="selfCareModal">
+        <div class="selfcare-content">
+            <h3>Tips & Trik Self Care 🌿</h3>
+            <ul>
+                <li>🧘‍♂️ Luangkan waktu istirahat tanpa gadget</li>
+                <li>😴 Tidur cukup dan teratur</li>
+                <li>🚶‍♀️ Olahraga ringan minimal 15 menit</li>
+                <li>📖 Lakukan aktivitas yang kamu sukai</li>
+                <li>💬 Ceritakan perasaan ke orang terpercaya</li>
+            </ul>
+            <button class="btn primary" onclick="closeSelfCare()">Tutup</button>
+        </div>
+    </div>
+
+    <!-- Navbar Start -->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">Heal<span>Hub</span>.</a>
+        <div class="navbar-nav">
+            <a href="index.html">Home</a>
+            <a href="Artikel.html">Artikel</a>
+            <a href="tes.html">Tes Psikotes</a>
+        </div>
+        <div class="navbar-extra"></div>
+        <div class="search-form">
+            <input type="search" id="search-box" placeholder="Cari kategori artikel..." autocomplete="off">
+            <label for="search-box"><i data-feather="search"></i></label>
+            <div id="search-dropdown" class="search-dropdown"></div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- KETENTUAN TES -->
+    <div class="terms-screen" id="termsScreen">
+        <div class="terms-card">
+            <h2>Ketentuan Tes Kesehatan Mental</h2>
+            <ul>
+                <li>Tes ini bertujuan untuk skrining awal kesehatan mental.</li>
+                <li>Jawablah setiap pertanyaan dengan jujur sesuai kondisi Anda.</li>
+                <li>Tidak ada jawaban benar atau salah.</li>
+                <li>Semua soal wajib diisi sebelum melanjutkan.</li>
+                <li>Hasil tes bukan diagnosis medis.</li>
+                <li>Jika merasa tidak nyaman, Anda dapat menghentikan tes.</li>
+            </ul>
+            <div class="terms-check">
+                <label>
+                    <input type="checkbox" id="agreeTerms">
+                    Saya telah membaca dan menyetujui ketentuan di atas
+                </label>
+            </div>
+            <button class="btn primary disabled" id="startBtn" onclick="startTest()" disabled>
+                Mulai Tes
+            </button>
+        </div>
+    </div>
+
+    <div class="container" id="testScreen" style="display:none;">
+        <h1>Tes Kesehatan Mental</h1>
+        <p class="subtitle">Jawablah sesuai kondisi Anda dalam 2 minggu terakhir</p>
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="card">
+            <span class="category" id="category"></span>
+            <form id="questionList"></form>
+        </div>
+        <div class="warning-box" id="warningBox">
+            <i data-feather="alert-circle"></i>
+            <span>Mohon isi semua soal sebelum melanjutkan.</span>
+        </div>
+        <div class="action">
+            <button class="btn secondary" onclick="prevCategory()">Sebelumnya</button>
+            <button class="btn primary" onclick="nextCategory()">Lanjut Kategori</button>
+        </div>
+    </div>
+
+    <!-- HASIL TES (DIIMPROVISASI) -->
+    <div class="result-screen" id="resultScreen" style="display:none;">
+        <div class="result-card">
+            <h1>Hasil Tes Kesehatan Mental</h1>
+            <p class="result-subtitle">Berikut ringkasan hasil berdasarkan jawaban Anda</p>
+
+            <!-- Skor List dengan Ikon dan Grid -->
+            <div class="score-list" id="scoreList">
+                <!-- Diisi oleh JS -->
+            </div>
+
+            <!-- Summary dan Category dalam Flex Layout -->
+            <div class="result-details">
+                <div class="result-summary" id="resultSummary"></div>
+                <div class="result-category" id="resultCategory"></div>
+            </div>
+
+            <!-- Grafik dengan Tooltip -->
+            <div class="result-chart">
+                <h3>Grafik Skor Kategori</h3>
+                <div class="bar">
+                    <span>PTSD</span>
+                    <div class="bar-track">
+                        <div id="bar-ptsd" data-tooltip="Skor PTSD"></div>
+                    </div>
+                </div>
+                <div class="bar">
+                    <span>Kecemasan</span>
+                    <div class="bar-track">
+                        <div id="bar-kecemasan" data-tooltip="Skor Kecemasan"></div>
+                    </div>
+                </div>
+                <div class="bar">
+                    <span>Depresi</span>
+                    <div class="bar-track">
+                        <div id="bar-depresi" data-tooltip="Skor Depresi"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-action">
+                <a href="#" id="articleLink" class="btn primary">
+                    Baca Artikel Rekomendasi
+                </a>
+            </div>
+
+            <!-- SELF CARE ZONE -->
+            <div class="selfcare-zone" onclick="openSelfCare()">
+                <img src="artikel/self-care.jpg" alt="Self Care Zone - Tips untuk merawat diri sendiri">
+                <div class="overlay">
+                    <h3>Self Care Zone</h3>
+                    <p>Klik untuk melihat tips</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit Warning Modal -->
+    <div class="exit-modal" id="exitModal">
+        <div class="exit-modal-content">
+            <i data-feather="alert-triangle"></i>
+            <h3>Keluar dari Tes?</h3>
+            <p>Progres tes Anda belum selesai. Jika keluar sekarang, semua jawaban akan hilang.</p>
+            <div class="exit-actions">
+                <button class="btn secondary" onclick="closeExitModal()">Tetap di Tes</button>
+                <button class="btn primary" id="confirmExit">Keluar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script>
+        feather.replace();
+    </script>
+    <script src="js/script-tes.js"></script>
+</body>
+</html>
